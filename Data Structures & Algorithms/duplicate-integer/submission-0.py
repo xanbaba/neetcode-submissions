@@ -1,0 +1,11 @@
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+      counts = {}
+
+      for num in nums:
+        if num in counts:
+            counts[num] += 1
+            return True
+        counts[num] = 0
+    
+      return False
